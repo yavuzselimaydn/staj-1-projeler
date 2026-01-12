@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.4.xsd">
+    <include file="db/changelog/0001_init_schema.sql" relativeToChangelogFile="false"/>
+    <include file="db/changelog/0002_add_product_details.sql" relativeToChangelogFile="false"/>
+    <include file="db/changelog/0003_add_blog_table.sql" relativeToChangelogFile="false"/>
+    <include file="db/changelog/0004_add_documantation.sql" relativeToChangelogFile="false"/>
+    <include file="db/changelog/0005_add_contact_table.sql" relativeToChangelogFile="false"/>
+    <include file="db/changelog/0006_refactor_metadata.sql" relativeToChangelogFile="false"/>
+    <include file="db/changelog/0007_add_icons.sql" relativeToChangelogFile="false"/>
+</databaseChangeLog>
